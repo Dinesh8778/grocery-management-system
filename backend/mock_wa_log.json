@@ -1,0 +1,23 @@
+[
+  {
+    "type": "document_mock",
+    "phone": "8778169902",
+    "orderNumber": "TXN-20260426-0003",
+    "pdfPath": "C:\\Users\\user\\Documents\\Project\\MINI-PROJECT\\grocery-management-system\\backend\\uploads\\invoices\\TXN-20260426-0003.pdf",
+    "timestamp": "2026-04-26T05:18:49.167Z"
+  },
+  {
+    "type": "reorder",
+    "timestamp": "2026-04-26T05:20:21.471Z",
+    "to": "9894365388",
+    "payload": {
+      "messaging_product": "whatsapp",
+      "recipient_type": "individual",
+      "to": "9894365388",
+      "type": "text",
+      "text": {
+        "body": "*Low Stock Alert - Reorder Request*\nStore: Fresh Mart\nProduct: Rice 5kg\nCurrent Stock: 20 units\nReorder Qty: 500 units\nPO Number: PO-20260426-0001\nUnit Cost: Rs.260\nPlease confirm this order by replying with the PO number."
+      }
+    }
+  }
+]
